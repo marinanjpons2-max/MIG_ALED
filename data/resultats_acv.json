@@ -1,0 +1,1578 @@
+{
+    "scenarios_electricite": {
+        "scenario2": {
+            "Electricity, from natural gas": 0.015,
+            "Electricity, hydropower, at run-of-river power plant": 0.085,
+            "Electricity imports": 0.01,
+            "Electricity, production mix photovoltaic, at plant": 0.14,
+            "Electricity, nuclear, at power plant pressure water reactor": 0.53,
+            "Electricity, at wind farm": 0.23
+        },
+        "scenario1": {
+            "Electricity, from natural gas": 0.11,
+            "Electricity, hydropower, at run-of-river power plant": 0.09,
+            "Electricity imports": 0.03,
+            "Electricity, production mix photovoltaic, at plant": 0.17,
+            "Electricity, nuclear, at power plant pressure water reactor": 0.35,
+            "Electricity, at wind farm": 0.26
+        },
+        "scenario3": {
+            "Electricity, from natural gas": 0,
+            "Electricity, hydropower, at run-of-river power plant": 0,
+            "Electricity imports": 0,
+            "Electricity, production mix photovoltaic, at plant": 0.5,
+            "Electricity, nuclear, at power plant pressure water reactor": 0,
+            "Electricity, at wind farm": 0.5
+        },
+        "scenario4": {
+            "Electricity, from natural gas": 0,
+            "Electricity, hydropower, at run-of-river power plant": 0,
+            "Electricity imports": 0,
+            "Electricity, production mix photovoltaic, at plant": 1,
+            "Electricity, nuclear, at power plant pressure water reactor": 0,
+            "Electricity, at wind farm": 0
+        },
+        "scenario5": {
+            "Electricity, from natural gas": 0,
+            "Electricity, hydropower, at run-of-river power plant": 0,
+            "Electricity imports": 0,
+            "Electricity, production mix photovoltaic, at plant": 0,
+            "Electricity, nuclear, at power plant pressure water reactor": 0,
+            "Electricity, at wind farm": 1
+        }
+    },
+    "impacts_hydrogene": {
+        "scenario2": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.4011501981750253,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 16.310606336240788,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 71.684339117348,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 1.4460350803594006e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.004994874240519003,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.032066016134176555,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.018683160789184465,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.011260242788825444,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 4.0645765695609836e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.0026764039099655503,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 48.84932813152832,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 6.263852854466352,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 9.31232557491057e-05,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 630.1164459912707,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 6.921026998127409e-10,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.0818552811127021e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 7.372924158259236e-09,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 3.0993563713633625,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.155584522695294e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.010019475939219797,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 3.1130039500393516,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 2.445253575437619e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.0036281027367692418,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 16.699219795392626,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 1.7531417073892747e-09,
+                "unite": " CTUh "
+            }
+        },
+        "scenario1": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.6841891590846105,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 27.859969579162588,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 48.145323023534885,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 2.620639048088541e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.005784788528347616,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.04600449549255101,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.022063021981711003,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.0176924274558863,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 3.3244892124014495e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.0029776750376126395,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 62.27679414023157,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 4.4904720251517425,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 9.884606149630383e-05,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 495.1310250416346,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 1.1691450935191618e-09,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.1543923869606531e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 8.17443851746312e-09,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 6.900132484324819,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.2361367721352835e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.0159138049752818,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 6.92023585129599,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 3.0151729393506735e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.004189561995889949,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 28.526650549273157,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 1.8460175837785172e-09,
+                "unite": " CTUh "
+            }
+        },
+        "scenario3": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.4341989411831488,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 15.163936873885058,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 0.6834342879854338,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 1.4818115381341293e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.003703971925172461,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.03510106286600916,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.02170723651829808,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.011985746117541734,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 1.440023756961289e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.0032364351340820937,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 139.01822462144608,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 1.036628150995055,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.00015108006910506173,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 38.20774258393476,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 7.473332642373032e-10,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.3088244026125416e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 8.549239753891538e-09,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 3.2140457803031293,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.3943168001514572e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.00947453669685854,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 3.2273084906920033,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 2.8871322999693576e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.003788173692015593,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 15.576072132544544,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 2.139784531632075e-09,
+                "unite": " CTUh "
+            }
+        },
+        "scenario4": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.49393741029677146,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 19.98979159408385,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 0.8702459313193955,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 1.725172785660981e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.004329077191513434,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.03802400100077587,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.023247509536395917,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.012806692396412031,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 1.5523289616416903e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.0036537405277965096,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 266.0947905307422,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 1.5620310660081673,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.00021464474857543309,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 47.02848138586909,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 8.88896480041437e-10,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.357625915178792e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 8.958736210834686e-09,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 3.8073542600415466,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.4472132772871386e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.013214899486690197,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 3.8248971838737367,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 3.144352767750459e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.004328024345499518,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 20.447442737642195,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 2.2554372923844767e-09,
+                "unite": " CTUh "
+            }
+        },
+        "scenario5": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.37446097548153934,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 10.338122841772739,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 0.49662421711410576,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 1.2384523421490082e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.003078871923834899,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.03217814931731913,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.020166976446927613,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.011164806737011389,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 1.3277194970480917e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.0028191332549960136,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 11.942730967790935,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 0.5112296669205164,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 8.751592572413274e-05,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 29.387078094487823,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 6.057712402270452e-10,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.260023299041842e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 8.139746738075057e-09,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 2.6207422992481915,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.3414207664225923e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.005734205423287857,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 2.6297248322592113,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 2.629913994845195e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.0032483275877318194,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 10.70474259901618,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 2.024132741704896e-09,
+                "unite": " CTUh "
+            }
+        }
+    },
+    "impacts_autres_blocs": {
+        "fuel_cell": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 15.960864773065651,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 2331.5583030143134,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 68.47077113282917,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 0.0009287141154040128,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.14520381148262407,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 1.3501311251504498,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 15.002261603921436,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 1.3730269770787933,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 2.1910503523183996e-05,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.26846957813468497,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 885.9741500808669,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 25.05833487838166,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.010198070847209568,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 3149.0933664717318,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 2.8573283956035426e-07,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 7.238832316659641e-06,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 3.187864885117623e-06,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 229.18840498018625,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.042669720177726e-05,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.9363012637610181,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 230.2393463407324,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 5.434208746005083e-07,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.11464009678514563,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 2293.8592681535397,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 2.576150194175754e-07,
+                "unite": " CTUh "
+            }
+        },
+        "batteriesg": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 1.8454508480778051,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 188.17243588064227,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 2.0372466383529746,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 2.617456384840392e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.04816564752399806,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.16913695278563473,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.43650249829165805,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.06717293894548884,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 7.181714883093001e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.052205649979554916,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 60.3293151935658,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 18.267372533723336,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.0005918378242563242,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 145.42971629283605,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 5.964408252661575e-09,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 2.0787404361530345e-06,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 1.6502822509604055e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 10.006339626990085,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 2.2437686612490757e-06,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.032762959603509584,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 10.042002599126224,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 2.8675174511501624e-08,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.0029000125326279643,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 189.9961854093285,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 2.2710731246146657e-08,
+                "unite": " CTUh "
+            }
+        },
+        "batteriesp": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.8167584884330713,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 109.58333504557154,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 1.4453390293498936,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 2.3739447790821151e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.02007237798338741,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.08908351737151747,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.10420684838077886,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.030225624032730037,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 3.5339632735663856e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.03384192738174571,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 45.40563068332461,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 1.4729392333038027,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.0003758134546026033,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 124.06392479134688,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 5.490274251529188e-09,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.3430428234615151e-06,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 6.267212393938809e-08,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 8.336169903491491,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.4057149474009027e-06,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.02447667148593371,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 8.363891491318055,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 2.039359431853155e-08,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.003244916340629424,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 110.3872506979658,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 1.4903308049757303e-08,
+                "unite": " CTUh "
+            }
+        },
+        "moteurse": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.34219437402596065,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 10.774855816232133,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 0.8536644025405197,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 3.8707614778032526e-08,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.002967574619258028,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.030935896279109937,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.023856070524382333,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.011105764761584975,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 2.0035822514575666e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.005822650943471983,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 8.744232759392256,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 0.27686484840814224,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.00012170164349730242,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 32.32859712117886,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 1.054582053481794e-09,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 2.2405222255216046e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 1.576018877382903e-08,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 2.8502408964317287,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 2.398124113259896e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.0063728781287977826,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 2.8582431906568964,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 4.519079033890296e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.0016294160963698978,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 11.109172650890942,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 3.4644861906980235e-09,
+                "unite": " CTUh "
+            }
+        },
+        "reservoirse": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.21952494499028052,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 11.631841350797567,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 1.2029046158316832,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 6.230787984621325e-08,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.003921893822227436,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.04119358114404981,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.022367524136160975,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.014071848967022915,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 3.0904725507387453e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.0016901089912150114,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 19.66517237012973,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 0.2699825534613103,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.00011906071094873376,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 55.45263965010109,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 1.2601158967983285e-09,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 2.9967445548799733e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 1.7256044051845589e-09,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 4.319101049394368,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 3.01400059893182e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.016198910382780454,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 4.336406677306085,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 8.110920338611198e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.0011067175289364568,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 11.842554055615789,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 6.850763770827207e-09,
+                "unite": " CTUh "
+            }
+        },
+        "bateaux": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 1427334.5635029536,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 28143710.409800228,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 2672058.9780900665,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 0.15146145188008642,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 7534.566385181404,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 78432.3840066161,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 31601.148354397737,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 40156.43449179474,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 0.6467854025319982,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 4589.6256491877775,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 34029534.56697168,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 1858623.307745856,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 81.94336942975926,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 115089922.44995372,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 0.004709379805851387,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 0.33717614523301265,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 0.0063556747790556156,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 10714107.077561177,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 0.3435318200120684,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 34229.75342315487,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 10752286.203532362,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 0.013143472881561131,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 3949.3725480287108,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 29461206.922391426,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 0.00843396355162804,
+                "unite": " CTUh "
+            }
+        },
+        "fioulg": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.006904133825663133,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 0.16813842959992994,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 0.0018240182437076397,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 2.0338664729789002e-09,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 3.5215327732636345e-05,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.0003663938708570556,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.0006250101388186252,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.00027970050970868457,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 5.680419034135127e-09,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 1.4105995586569744e-06,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 0.08830009397652372,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 0.0013109954797142255,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 8.309361927223252e-09,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 1.1953322307742122,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 1.294254143426274e-11,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.2239423997248693e-10,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 2.814224267055706e-11,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 0.0970192134278551,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.5053648264304396e-10,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 2.6373456510846364e-05,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 0.09705289516721137,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 1.804615880577847e-11,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 7.3082828454266635e-06,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 0.1749478364643956,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 5.1035992471445626e-12,
+                "unite": " CTUh "
+            }
+        },
+        "fioulp": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 0.006862093365082342,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 0.16787561382884228,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 0.0016986088836241325,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 2.0645909754027957e-09,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 2.7672745702731283e-05,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.00028531398019784567,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.00010706397929513376,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.00023051213890229344,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 5.254018545635219e-10,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 1.3285662021247682e-06,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 0.0885138828974897,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 0.0012745217808107314,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 8.235032438064188e-09,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 1.2122724229796908,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 3.362158954325202e-12,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.378321572005735e-10,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 2.7304353819228416e-11,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 0.09489890029511407,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.6513651101980197e-10,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 2.482661828485479e-05,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 0.09493091731036002,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 5.212124022266845e-12,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 7.190396961101494e-06,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 0.17464161298193273,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 1.8499469736788957e-12,
+                "unite": " CTUh "
+            }
+        },
+        "moteurst": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 287.039119759772,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 9321.856358897066,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 670.048343188414,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 6.525733784338348e-05,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 2.551447505340028,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 26.931336398974363,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 10.54506611243696,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 12.099352336253865,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 0.00025416455379323406,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 1.0156951299461234,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 9176.758439672827,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 187.39575764233587,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 0.0185403984126322,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 47558.98939172399,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 1.5096532224683627e-06,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 0.0003713371587952886,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 1.3588206079462191e-06,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 4318.362434075573,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 0.00037269597940323487,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 8.555130295324503,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 4327.746442629162,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 5.671342585303023e-06,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.8288782582643601,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 9594.895533626184,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 4.161671686959131e-06,
+                "unite": " CTUh "
+            }
+        },
+        "reservoirst": {
+            "Ecotoxicity freshwater (organics)": {
+                "valeur": 1.0907239092560204,
+                "unite": "CTUe"
+            },
+            "Ecotoxicity freshwater (inorganics)": {
+                "valeur": 32.515619718398774,
+                "unite": "CTUe"
+            },
+            "Ionising radiation (human health)": {
+                "valeur": 7.2987086482624175,
+                "unite": "kBq U235 eq"
+            },
+            "Ozone depletion": {
+                "valeur": 2.064515572171835e-07,
+                "unite": "kg CFC11 eq"
+            },
+            "Eutrophication marine": {
+                "valeur": 0.008296378988665785,
+                "unite": "kg N eq"
+            },
+            "Eutrophication terrestrial": {
+                "valeur": 0.06548740102653294,
+                "unite": "mol N eq"
+            },
+            "Acidification": {
+                "valeur": 0.03907942072872311,
+                "unite": "mol H+ eq"
+            },
+            "Photochemical ozone formation (human health)": {
+                "valeur": 0.02353420472404183,
+                "unite": "kg NMVOC eq"
+            },
+            "Particulate matter": {
+                "valeur": 5.546126995291642e-07,
+                "unite": "disease incidence"
+            },
+            "Eutrophication freshwater": {
+                "valeur": 0.0050290541013062835,
+                "unite": "kg P eq"
+            },
+            "Land use": {
+                "valeur": 38.365667786368846,
+                "unite": "dimensionless (pt)"
+            },
+            "Water use": {
+                "valeur": 1.8794362100897086,
+                "unite": "m3 world eq"
+            },
+            "Resource use minerals and metals": {
+                "valeur": 1.6913152598156298e-05,
+                "unite": "kg Sb eq"
+            },
+            "Resource use fossils": {
+                "valeur": 178.94604670000058,
+                "unite": "MJ (net calorific)"
+            },
+            "Human toxicity cancer (organics)": {
+                "valeur": 2.4107317443353606e-09,
+                "unite": " CTUh "
+            },
+            "Human toxicity non-cancer (inorganics)": {
+                "valeur": 1.5287753472232347e-07,
+                "unite": "CTUh"
+            },
+            "Human toxicity non-cancer (organics)": {
+                "valeur": 3.7306202863273565e-09,
+                "unite": "CTUh"
+            },
+            "Climate change (fossil)": {
+                "valeur": 12.664577511341014,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity non-cancer": {
+                "valeur": 1.566081550086508e-07,
+                "unite": "CTUh"
+            },
+            "Climate change (biogenic)": {
+                "valeur": 0.05525034997918122,
+                "unite": "kg CO2 eq"
+            },
+            "Climate change": {
+                "valeur": 12.73114097589966,
+                "unite": "kg CO2 eq"
+            },
+            "Human toxicity cancer": {
+                "valeur": 8.279434957557633e-09,
+                "unite": " CTUh "
+            },
+            "Climate change (land use)": {
+                "valeur": 0.011313114579463369,
+                "unite": "kg CO2 eq"
+            },
+            "Ecotoxicity freshwater": {
+                "valeur": 33.5930794173334,
+                "unite": "CTUe"
+            },
+            "Human toxicity cancer (inorganics)": {
+                "valeur": 5.868692415815626e-09,
+                "unite": " CTUh "
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+﻿categorie,reference,dimension,unite_dimension,cout_eur,nature,source
+moteur_elec,1,400,kW,382.3529411764706,L2 20000h; tarif IDR / 17000 hypothese,https://doi.org/10.1051/matecconf/201817701011 tableau 6
+moteur_elec,2,700,kW,558.8235294117648,L2 20000h; tarif IDR / 17000 hypothese,https://doi.org/10.1051/matecconf/201817701011 tableau 6
+moteur_thermique,1,3440,kW,268352.9411764706,Top overhaul; main + pieces; IDR / 17000 hypothese,https://doi.org/10.1051/matecconf/201817701011 tableau 5
+moteur_thermique,2,565,kW,55000.0,Top overhaul; main + pieces; IDR / 17000 hypothese,https://doi.org/10.1051/matecconf/201817701011 tableau 5
+moteur_thermique,3,846,kW,80235.29411764706,Top overhaul; main + pieces; IDR / 17000 hypothese,https://doi.org/10.1051/matecconf/201817701011 tableau 5
